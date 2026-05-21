@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motores de LAXUS | Ingeniería</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Montserrat', sans-serif; }
+        body { background-color: #f4f6f5; color: #1f2421; line-height: 1.6; }
+        header { background-color: #004225; padding: 20px 50px; display: flex; justify-content: space-between; align-items: center; }
+        .logo h1 { font-size: 24px; color: #ffffff; font-weight: 700; letter-spacing: 2px; }
+        nav a { text-decoration: none; color: #e0e0e0; margin-left: 20px; font-weight: 600; font-size: 13px; text-transform: uppercase; }
+        nav a:hover, .active { color: #c4d600; }
+        
+        .layout-extenso { max-width: 1200px; margin: 50px auto; padding: 0 20px; }
+        .contenido-principal { width: 100%; }
+        
+        .motor-card { background: white; padding: 40px; border-radius: 6px; margin-bottom: 30px; box-shadow: 0 4px 12px rgba(0,0,0,0.02); border-top: 4px solid #004225; }
+        .motor-card h3 { color: #004225; margin-bottom: 15px; font-size: 26px; text-transform: uppercase; }
+        .img-grande-motor { width: 100%; height: 320px; background: #ddd; margin-bottom: 25px; display: flex; align-items: center; justify-content: center; color: #555; border-radius: 4px; }
+        
+        .galeria-mecanica { display: flex; gap: 15px; margin: 25px 0; }
+        .foto-mecanica { flex: 1; height: 110px; background-color: #eee; display: flex; align-items: center; justify-content: center; font-size: 11px; color: #777; border-radius: 4px; }
+
+        table { width: 100%; border-collapse: collapse; margin-top: 25px; }
+        th { background: #1f2421; color: white; padding: 14px; text-align: left; font-size: 14px; text-transform: uppercase; }
+        td { padding: 14px; border-bottom: 1px solid #eee; font-size: 14px; color: #333; }
+        tr:nth-child(even) { background-color: #fcfdfc; }
+        
+        footer { background-color: #1f2421; color: #888888; text-align: center; padding: 30px; margin-top: 60px; border-top: 3px solid #004225; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo"><h1>LAXUS</h1></div>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="historia.html">Historia</a>
+            <a href="modelos.html">Modelos</a>
+            <a href="motores.html" class="active">Motores</a>
+            <a href="servicio.html">Servicio</a>
+            <a href="personalizacion.html">Personalización</a>
+        </nav>
+    </header>
+
+    <div class="layout-extenso">
+        <main class="contenido-principal">
+            <h2 style="color: #004225; margin-bottom: 30px; font-size: 32px; border-bottom: 2px solid #004225; padding-bottom: 10px; text-transform: uppercase;">Ingeniería Avanzada de Propulcion de LAXUS</h2>
+            
+            <div class="motor-card">
+                <h3>Bloque V12 Twin-Turbocharger 5.2L (High-Performance Architecture)</h3>
+                <p><img src="aston-martin-valkyrie-s-cosworth-v12-engine.jpg" alt="" width="1049" height="587"/></p>
+                <p style="text-align: justify; margin-bottom: 15px;">Nuestra obra cumbre en ingeniería térmica interna. Este motor cuenta con camisas de cilindros recubiertas con aleación antifricción de baja tolerancia y turbocompresores de doble entrada para eliminar por completo el retraso de respuesta (*turbo-lag*). Su bloque y culatas están fundidos en una aleación de aluminio y silicio estructural de alta resistencia térmica.</p>
+                
+                <p style="text-align: justify;">El sistema de lubricación por cárter seco garantiza un flujo constante de aceite de alta viscosidad incluso bajo fuerzas G laterales extremas en curvas rápidas. La inyección directa de combustible a alta presión trabaja en conjunto con encendidos multichispa secuenciales, optimizando la quema de combustible y reduciendo sustancialmente las pérdidas cinéticas por calor.</p>
+                <p style="text-align: justify;">&nbsp;</p>
+                <p style="text-align: justify;"><img src="MOTOR 1.jpg" width="1077" height="716" alt=""/></p>
+                <p>&nbsp;</p>
+                <p>&nbsp;</p>
+                <table>
+                  <thead><tr><th>Especificación Técnica Expandida</th><th>Métricas de Rendimiento y Tolerancia</th></tr></thead>
+                    <tbody>
+                        <tr><td>Potencia Efectiva del Sistema</td><td>715 HP a 6,500 RPM</td></tr>
+                        <tr><td>Torque Neto Máximo Lineal</td><td>900 Nm desde las 1,800 RPM hasta las 5,000 RPM</td></tr>
+                        <tr><td>Configuración de Distribución</td><td>48 Válvulas con Apertura Variable Inteligente DOHC</td></tr>
+                        <tr><td>Relación de Compresión Interna</td><td>10.5:1 Optimizada para Sobrealimentación</td></tr>
+                        <tr><td>Sistema de Enfriamiento Continuo</td><td>Radiadores triples frontales con flujo de agua segmentado</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+    <footer><p>&copy; 2026 LAXUS. Eficiencia y Poder Puro.</p></footer>
+</body>
+</html>

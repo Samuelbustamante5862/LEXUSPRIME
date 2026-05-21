@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicio al Cliente | LAXUS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Montserrat', sans-serif; }
+        body { background-color: #f4f6f5; color: #1f2421; line-height: 1.6; }
+        header { background-color: #004225; padding: 20px 50px; display: flex; justify-content: space-between; align-items: center; }
+        .logo h1 { font-size: 24px; color: #ffffff; font-weight: 700; letter-spacing: 2px; }
+        nav a { text-decoration: none; color: #e0e0e0; margin-left: 20px; font-weight: 600; font-size: 13px; text-transform: uppercase; }
+        nav a:hover, .active { color: #c4d600; }
+        
+        .layout-extenso { max-width: 1200px; margin: 50px auto; padding: 0 20px; }
+        .contenido-principal { width: 100%; }
+        
+        .form-area { background: white; padding: 45px; border-radius: 6px; box-shadow: 0 4px 15px rgba(0,0,0,0.02); border-top: 4px solid #004225; }
+        .form-group { margin-bottom: 20px; }
+        .form-group label { display: block; margin-bottom: 8px; font-weight: 600; font-size: 14px; color: #1f2421; }
+        .form-group input, .form-group textarea { width: 100%; padding: 14px; border: 1px solid #ddd; border-radius: 4px; font-size: 14px; background: #fafafa; }
+        .form-group textarea { height: 140px; resize: none; }
+        .btn-submit { background: #004225; color: white; padding: 14px 25px; border: none; font-weight: 600; border-radius: 4px; cursor: pointer; transition: all 0.3s; width: 100%; border: 1px solid #c4d600; text-transform: uppercase; letter-spacing: 1px; }
+        .btn-submit:hover { background: #c4d600; color: #1f2421; }
+        
+        .galeria-atencion { display: flex; gap: 15px; margin: 30px 0; }
+        .atencion-mini { flex: 1; height: 110px; background-color: #eee; display: flex; align-items: center; justify-content: center; font-size: 11px; color: #666; border-radius: 4px; border: 1px solid #ddd; }
+
+        footer { background-color: #1f2421; color: #888888; text-align: center; padding: 30px; margin-top: 60px; border-top: 3px solid #004225; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo"><h1>LAXUS</h1></div>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="historia.html">Historia</a>
+            <a href="modelos.html">Modelos</a>
+            <a href="motores.html">Motores</a>
+            <a href="servicio.html" class="active">Servicio</a>
+            <a href="personalizacion.html">Personalización</a>
+        </nav>
+    </header>
+
+    <div class="layout-extenso">
+        <main class="contenido-principal">
+            <div class="form-area">
+                <h2 style="color:#004225; margin-bottom: 20px; font-size: 32px; border-bottom: 2px solid #004225; padding-bottom: 10px; text-transform: uppercase;">Soporte Tecnico Especializado atento </h2>
+                <p style="font-size:15px; margin-bottom:20px; color:#444; text-align: justify;">Nuestros ingenieros de soporte están disponibles para coordinar el mantenimiento preventivo y de diagnóstico de su unidad con cobertura total de traslado especializado en grúa cerrada. Al enviar su requerimiento, un asesor técnico certificado se comunicará con usted en menos de 15 minutos para programar la recolección de la unidad.</p>
+                
+                <p style="font-size:15px; margin-bottom:25px; color:#444; text-align: justify;">Contamos con herramientas de escaneo telemétrico conectadas directamente a nuestra fábrica en tiempo real, permitiendo actualizaciones del firmware del motor, calibración fina de la amortiguación adaptativa y revisiones de seguridad predictiva antes de cualquier entrada a pista o viaje prolongado.</p>
+                <p style="font-size:15px; margin-bottom:25px; color:#444; text-align: justify;"><img src="Vantage LF.jpg" alt="" width="764" height="519"/></p>
+                <h1 style="font-family: Montserrat, sans-serif">CONTACTANOS:</h1>
+                <form action="#" method="post">
+                    <div class="form-group">
+                        <label>Nombre del Propietario Registrado</label>
+                        <input type="text" placeholder="Escriba su nombre completo para validación en base de datos...">
+                  </div>
+                    <div class="form-group">
+                        <label>Número de Serie del Vehículo (Identificador PIN de 17 dígitos)</label>
+                        <input type="text" placeholder="Verifique el código en la esquina inferior del parabrisas...">
+                    </div>
+                    <div class="form-group">
+                      <label>Describa los Requerimientos Específicos o Síntomas detectados</label>
+                        <textarea placeholder="Detalle fallas, kilometraje actual o especificaciones del servicio solicitado..."></textarea>
+                    </div>
+                    <button type="button" class="btn-submit">Enviar Requerimiento Urgente al Taller Central</button>
+                </form>
+            </div>
+        </main>
+    </div>
+
+    <footer><p>&copy; 2026 LAXUS. Compromiso Postventa Absoluto.</p></footer>
+</body>
+</html>
